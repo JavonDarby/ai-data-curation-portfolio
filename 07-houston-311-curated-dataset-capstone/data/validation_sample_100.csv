@@ -1,0 +1,101 @@
+CASE_NUMBER,SR_TYPE,COUNCIL_DISTRICT,STATUS,CREATED_DATE,CLOSED_DATE,p_blank_district,p_district_prefix,p_sr_type_format,p_closed_no_date,p_negative_duration,any_problem,hand_review_notes,curated_request_type,curated_council_district,curated_quality_flag,curated_sla_status
+26-1045134,Missed Heavy Trash Pickup,D,Closed,2026-09-19 18:47:37,2026-09-25 23:41:26,False,False,False,False,False,False,,Missed Heavy Trash Pickup,D,VALID,MET_SLA
+26-1046733,Street Sign Missing/Damaged,A,Closed,2026-08-09 07:57:14,2026-08-09 16:02:13,False,False,False,False,False,False,,Street Sign Missing/Damaged,A,VALID,MET_SLA
+26-1047529,TREE REMOVAL / TRIMMING  ,B,In Progress,2026-07-08 23:25:29,,False,False,True,False,False,True,,Tree Removal / Trimming,B,VALID,OPEN_OR_CANCELLED
+26-1045582,Street Sign Missing/Damaged,District C,Open,2026-09-19 23:03:56,,False,True,False,False,False,True,,Street Sign Missing/Damaged,C,VALID,OPEN_OR_CANCELLED
+26-1049004,Street Light Outage,B,Closed,2026-09-30 20:47:55,2026-10-02 08:31:51,False,False,False,False,False,False,,Street Light Outage,B,VALID,MET_SLA
+26-1047417,Missed Heavy Trash Pickup,D,Closed,2026-09-27 18:18:32,2026-10-10 15:30:16,False,False,False,False,False,False,,Missed Heavy Trash Pickup,D,VALID,MISSED_SLA
+26-1048679,street sign missing/damaged,G,Closed,2026-09-07 20:59:37,2026-09-13 06:25:43,False,False,True,False,False,True,,Street Sign Missing/Damaged,G,VALID,MET_SLA
+26-1047516,Missed Garbage Pickup,E,Closed,2026-07-11 15:34:00,2026-07-13 09:12:40,False,False,False,False,False,False,,Missed Garbage Pickup,E,VALID,MET_SLA
+26-1049829,Nuisance on Property,H,Closed,2026-07-05 08:46:29,2026-07-18 06:59:59,False,False,False,False,False,False,,Nuisance on Property,H,VALID,MET_SLA
+26-1045433,Nuisance on Property,,Open,2026-09-10 03:23:05,,True,False,False,False,False,True,,Nuisance on Property,UNKNOWN,MISSING_DISTRICT_FLAGGED,OPEN_OR_CANCELLED
+26-1048314,Tree Removal / Trimming,I,Open,2026-07-30 21:15:03,,False,False,False,False,False,False,,Tree Removal / Trimming,I,VALID,OPEN_OR_CANCELLED
+26-1048812,Pothole,H,Closed,2026-09-10 07:38:32,2026-09-10 17:00:23,False,False,False,False,False,False,,Pothole,H,VALID,MET_SLA
+26-1047967,Street Light Outage,,Closed,2026-08-05 12:17:26,2026-08-14 17:07:00,True,False,False,False,False,True,,Street Light Outage,UNKNOWN,MISSING_DISTRICT_FLAGGED,MET_SLA
+26-1049477,Missed Garbage Pickup,C,In Progress,2026-09-23 23:24:21,,False,False,False,False,False,False,,Missed Garbage Pickup,C,VALID,OPEN_OR_CANCELLED
+26-1047549,Missed Garbage Pickup,,Closed,2026-09-30 12:30:14,2026-10-01 10:56:50,True,False,False,False,False,True,,Missed Garbage Pickup,UNKNOWN,MISSING_DISTRICT_FLAGGED,MET_SLA
+26-1045839,Missed Recycling Pickup,F,Closed,2026-07-31 14:41:29,2026-07-31 18:56:50,False,False,False,False,False,False,,Missed Recycling Pickup,F,VALID,MET_SLA
+26-1046396,Water Leak,I,Closed,2026-08-11 01:14:35,2026-08-19 03:09:43,False,False,False,False,False,False,,Water Leak,I,VALID,MISSED_SLA
+26-1048949,Water Leak,C,Closed,2026-08-31 02:49:00,2026-09-01 08:32:42,False,False,False,False,False,False,,Water Leak,C,VALID,MET_SLA
+26-1046928,Park Maintenance,F,Closed,2026-08-31 12:11:05,2026-09-03 08:25:45,False,False,False,False,False,False,,Park Maintenance,F,VALID,MET_SLA
+26-1046083,Water Main Break,K,Closed,2026-07-16 03:29:07,2026-07-16 13:25:09,False,False,False,False,False,False,,Water Main Break,K,VALID,MET_SLA
+26-1045075,Storm Debris / Drainage,K,Closed,2026-07-12 21:10:15,2026-07-16 17:19:45,False,False,False,False,False,False,,Storm Debris / Drainage,K,VALID,MET_SLA
+26-1046143,Missed Heavy Trash Pickup,F,Closed,2026-09-09 05:39:26,2026-09-19 00:19:23,False,False,False,False,False,False,,Missed Heavy Trash Pickup,F,VALID,MISSED_SLA
+26-1048316,Container Repair or Replace,D,Closed,2026-08-20 10:37:18,2026-08-23 12:18:09,False,False,False,False,False,False,,Container Repair or Replace,D,VALID,MET_SLA
+26-1045838,Water Leak,District D,Closed,2026-09-15 07:05:45,2026-09-18 12:20:25,False,True,False,False,False,True,,Water Leak,D,VALID,MISSED_SLA
+26-1048480,Sewer Wastewater,C,Closed,2026-09-15 14:52:32,2026-09-17 23:39:48,False,False,False,False,False,False,,Sewer Wastewater,C,VALID,MISSED_SLA
+26-1049437,Missed Garbage Pickup,A,Closed,2026-07-25 21:38:12,2026-07-26 07:36:55,False,False,False,False,False,False,,Missed Garbage Pickup,A,VALID,MET_SLA
+26-1045491,Pothole,B,Open,2026-08-18 06:05:20,,False,False,False,False,False,False,,Pothole,B,VALID,OPEN_OR_CANCELLED
+26-1046050,Nuisance on Property,H,Closed,2026-09-06 21:50:31,2026-09-19 06:33:15,False,False,False,False,False,False,,Nuisance on Property,H,VALID,MET_SLA
+26-1049682,Bandit Sign,J,Closed,2026-09-22 10:57:34,2026-09-27 19:52:38,False,False,False,False,False,False,,Bandit Sign,J,VALID,MET_SLA
+26-1048953,Park Maintenance,,Closed,2026-07-10 17:44:48,2026-07-16 21:02:43,True,False,False,False,False,True,,Park Maintenance,UNKNOWN,MISSING_DISTRICT_FLAGGED,MET_SLA
+26-1045222,Missed Heavy Trash Pickup,H,Closed,2026-08-17 08:23:15,2026-08-20 15:51:39,False,False,False,False,False,False,,Missed Heavy Trash Pickup,H,VALID,MET_SLA
+26-1049546,Missed Garbage Pickup,J,Closed,2026-09-17 19:11:57,2026-09-21 20:54:19,False,False,False,False,False,False,,Missed Garbage Pickup,J,VALID,MISSED_SLA
+26-1046422,Tree Removal / Trimming,J,In Progress,2026-07-15 13:55:27,,False,False,False,False,False,False,,Tree Removal / Trimming,J,VALID,OPEN_OR_CANCELLED
+26-1047061,Missed Recycling Pickup,E,Cancelled,2026-08-02 07:25:12,,False,False,False,False,False,False,,Missed Recycling Pickup,E,VALID,OPEN_OR_CANCELLED
+26-1048202,Water Leak,J,Closed,2026-08-10 07:47:07,2026-08-12 01:16:07,False,False,False,False,False,False,,Water Leak,J,VALID,MET_SLA
+26-1048871,Tree Removal / Trimming,A,Closed,2026-08-11 04:31:50,2026-08-15 09:42:53,False,False,False,False,False,False,,Tree Removal / Trimming,A,VALID,MET_SLA
+26-1045107,Traffic Signal Maintenance,G,Closed,2026-08-16 16:24:54,2026-08-18 08:00:15,False,False,False,False,False,False,,Traffic Signal Maintenance,G,VALID,MET_SLA
+26-1045101,Missed Heavy Trash Pickup,C,Closed,2026-08-05 03:21:54,2026-08-08 19:34:51,False,False,False,False,False,False,,Missed Heavy Trash Pickup,C,VALID,MET_SLA
+26-1049559,Junk Motor Vehicle,J,Closed,2026-09-15 22:19:31,2026-09-27 12:34:57,False,False,False,False,False,False,,Junk Motor Vehicle,J,VALID,MET_SLA
+26-1049540,Park Maintenance,D,Closed,2026-08-28 05:36:25,2026-08-31 15:12:07,False,False,False,False,False,False,,Park Maintenance,D,VALID,MET_SLA
+26-1048650,Nuisance on Property,F,Closed,2026-07-20 23:05:46,2026-07-23 20:52:45,False,False,False,False,False,False,,Nuisance on Property,F,VALID,MET_SLA
+26-1045351,Missed Heavy Trash Pickup,H,Closed,2026-08-27 12:19:03,2026-08-31 02:05:59,False,False,False,False,False,False,,Missed Heavy Trash Pickup,H,VALID,MET_SLA
+26-1045061,Street Light Outage,J,Closed,2026-07-09 00:12:46,2026-07-16 01:01:21,False,False,False,False,False,False,,Street Light Outage,J,VALID,MET_SLA
+26-1049911,Park Maintenance,,Open,2026-07-09 22:58:48,,True,False,False,False,False,True,,Park Maintenance,UNKNOWN,MISSING_DISTRICT_FLAGGED,OPEN_OR_CANCELLED
+26-1045149,Nuisance on Property,F,Closed,2026-09-28 17:54:19,2026-10-04 21:46:23,False,False,False,False,False,False,,Nuisance on Property,F,VALID,MET_SLA
+26-1049845,Missed Recycling Pickup,B,Closed,2026-09-10 01:25:27,2026-09-12 08:10:21,False,False,False,False,False,False,,Missed Recycling Pickup,B,VALID,MET_SLA
+26-1047446,Storm Debris / Drainage,A,Closed,2026-07-07 11:55:33,2026-07-10 15:35:03,False,False,False,False,False,False,,Storm Debris / Drainage,A,VALID,MET_SLA
+26-1046878,Water Leak,F,Closed,2026-08-10 22:49:26,2026-08-15 03:46:19,False,False,False,False,False,False,,Water Leak,F,VALID,MISSED_SLA
+26-1047507,Missed Heavy Trash Pickup,G,Open,2026-09-29 10:31:27,,False,False,False,False,False,False,,Missed Heavy Trash Pickup,G,VALID,OPEN_OR_CANCELLED
+26-1047679,Nuisance on Property,A,Closed,2026-09-12 14:27:10,2026-09-22 16:18:55,False,False,False,False,False,False,,Nuisance on Property,A,VALID,MET_SLA
+26-1049062,Water Leak,C,Closed,2026-08-16 15:03:20,2026-08-17 23:02:44,False,False,False,False,False,False,,Water Leak,C,VALID,MET_SLA
+26-1049330,Traffic Signal Maintenance,D,Closed,2026-09-24 08:02:45,2026-09-25 03:55:01,False,False,False,False,False,False,,Traffic Signal Maintenance,D,VALID,MET_SLA
+26-1047411,Missed Heavy Trash Pickup,I,Closed,2026-08-05 08:04:50,2026-08-14 05:33:38,False,False,False,False,False,False,,Missed Heavy Trash Pickup,I,VALID,MISSED_SLA
+26-1049967,Junk Motor Vehicle,A,Closed,2026-09-24 13:32:31,2026-10-12 15:03:48,False,False,False,False,False,False,,Junk Motor Vehicle,A,VALID,MISSED_SLA
+26-1045163,Container Repair or Replace,District D,Closed,2026-07-03 04:00:31,2026-07-04 03:29:02,False,True,False,False,False,True,,Container Repair or Replace,D,VALID,MET_SLA
+26-1045538,Pothole,E,Closed,2026-09-20 14:57:57,2026-09-25 01:35:41,False,False,False,False,False,False,,Pothole,E,VALID,MET_SLA
+26-1048903,Container Repair or Replace,B,Closed,2026-09-19 00:42:47,2026-09-22 07:49:42,False,False,False,False,False,False,,Container Repair or Replace,B,VALID,MET_SLA
+26-1045902,Storm Debris / Drainage,B,Closed,2026-09-19 04:44:52,2026-09-19 08:47:01,False,False,False,False,False,False,,Storm Debris / Drainage,B,VALID,MET_SLA
+26-1048557,Missed Garbage Pickup,G,Closed,2026-09-30 04:05:55,2026-09-30 15:19:20,False,False,False,False,False,False,,Missed Garbage Pickup,G,VALID,MET_SLA
+26-1048644,Pothole,G,Closed,2026-09-11 15:42:00,2026-09-13 06:47:11,False,False,False,False,False,False,,Pothole,G,VALID,MET_SLA
+26-1047127,Missed Heavy Trash Pickup,I,Closed,2026-07-18 19:59:35,2026-07-22 10:13:13,False,False,False,False,False,False,,Missed Heavy Trash Pickup,I,VALID,MET_SLA
+26-1049347,Water Leak,G,Closed,2026-08-14 19:12:19,2026-08-15 05:02:24,False,False,False,False,False,False,,Water Leak,G,VALID,MET_SLA
+26-1047713,Water Main Break,B,In Progress,2026-09-11 00:24:49,,False,False,False,False,False,False,,Water Main Break,B,VALID,OPEN_OR_CANCELLED
+26-1048463,Missed Garbage Pickup,A,Closed,2026-08-12 01:55:20,2026-08-19 04:00:06,False,False,False,False,False,False,,Missed Garbage Pickup,A,VALID,MISSED_SLA
+26-1048171,Pothole,H,Closed,2026-08-30 05:22:43,2026-09-07 06:20:24,False,False,False,False,False,False,,Pothole,H,VALID,MISSED_SLA
+26-1049619,Missed Recycling Pickup,I,In Progress,2026-08-11 14:37:57,,False,False,False,False,False,False,,Missed Recycling Pickup,I,VALID,OPEN_OR_CANCELLED
+26-1045925,Street Light Outage,K,Closed,2026-09-06 23:50:41,2026-09-15 15:32:34,False,False,False,False,False,False,,Street Light Outage,K,VALID,MET_SLA
+26-1046472,Water Leak,B,Closed,2026-07-02 11:48:33,2026-07-03 22:43:25,False,False,False,False,False,False,,Water Leak,B,VALID,MET_SLA
+26-1045381,Missed Garbage Pickup,District F,Closed,2026-07-22 06:42:58,2026-07-24 07:52:58,False,True,False,False,False,True,,Missed Garbage Pickup,F,VALID,MET_SLA
+26-1049621,Missed Garbage Pickup,C,Closed,2026-08-15 12:12:45,2026-08-17 23:26:12,False,False,False,False,False,False,,Missed Garbage Pickup,C,VALID,MET_SLA
+26-1046894,Water Main Break,D,Open,2026-08-01 08:06:28,,False,False,False,False,False,False,,Water Main Break,D,VALID,OPEN_OR_CANCELLED
+26-1046965,Missed Heavy Trash Pickup,D,Closed,2026-08-12 19:41:02,2026-08-18 07:37:32,False,False,False,False,False,False,,Missed Heavy Trash Pickup,D,VALID,MET_SLA
+26-1048354,Park Maintenance,D,Closed,2026-08-16 11:57:03,2026-08-17 05:50:20,False,False,False,False,False,False,,Park Maintenance,D,VALID,MET_SLA
+26-1049040,Sewer Wastewater,J,Closed,2026-07-21 16:33:24,2026-07-21 19:35:49,False,False,False,False,False,False,,Sewer Wastewater,J,VALID,MET_SLA
+26-1049575,Missed Recycling Pickup,J,In Progress,2026-08-08 10:14:37,,False,False,False,False,False,False,,Missed Recycling Pickup,J,VALID,OPEN_OR_CANCELLED
+26-1049192,Missed Recycling Pickup,H,Cancelled,2026-08-24 00:46:25,,False,False,False,False,False,False,,Missed Recycling Pickup,H,VALID,OPEN_OR_CANCELLED
+26-1047459,Tree Removal / Trimming,District F,Open,2026-08-10 12:58:13,,False,True,False,False,False,True,,Tree Removal / Trimming,F,VALID,OPEN_OR_CANCELLED
+26-1045619,Junk Motor Vehicle,D,Cancelled,2026-08-01 20:30:19,,False,False,False,False,False,False,,Junk Motor Vehicle,D,VALID,OPEN_OR_CANCELLED
+26-1049656,Water Leak,District B,Closed,2026-07-10 10:18:59,2026-07-19 05:34:47,False,True,False,False,False,True,,Water Leak,B,VALID,MISSED_SLA
+26-1046689,Nuisance on Property,C,In Progress,2026-07-22 21:17:17,,False,False,False,False,False,False,,Nuisance on Property,C,VALID,OPEN_OR_CANCELLED
+26-1048403,Missed Heavy Trash Pickup,K,Closed,2026-08-22 10:34:02,2026-09-04 23:11:17,False,False,False,False,False,False,,Missed Heavy Trash Pickup,K,VALID,MISSED_SLA
+26-1048466,MISSED GARBAGE PICKUP  ,G,Closed,2026-07-19 21:53:49,,False,False,True,True,False,True,,Missed Garbage Pickup,G,MISSING_CLOSED_DATE,UNVERIFIABLE_TIMESTAMP
+26-1045271,Missed Garbage Pickup,H,Closed,2026-09-14 14:03:55,2026-09-15 19:56:28,False,False,False,False,False,False,,Missed Garbage Pickup,H,VALID,MET_SLA
+26-1047661,Street Light Outage,E,Closed,2026-08-31 09:56:37,2026-09-06 17:29:32,False,False,False,False,False,False,,Street Light Outage,E,VALID,MET_SLA
+26-1046518,Pothole,G,Closed,2026-08-13 18:34:28,2026-08-14 13:04:00,False,False,False,False,False,False,,Pothole,G,VALID,MET_SLA
+26-1047421,Water Leak,I,Closed,2026-08-01 09:41:35,2026-08-09 13:23:10,False,False,False,False,False,False,,Water Leak,I,VALID,MISSED_SLA
+26-1048081,Street Light Outage,A,Closed,2026-08-20 05:33:30,2026-08-29 16:28:40,False,False,False,False,False,False,,Street Light Outage,A,VALID,MET_SLA
+26-1045873,Pothole,K,Closed,2026-09-21 06:18:54,2026-09-29 06:02:24,False,False,False,False,False,False,,Pothole,K,VALID,MISSED_SLA
+26-1049812,Park Maintenance,B,Closed,2026-09-06 00:40:06,2026-09-18 17:24:12,False,False,False,False,False,False,,Park Maintenance,B,VALID,MISSED_SLA
+26-1046831,Missed Garbage Pickup,B,Closed,2026-09-21 04:30:38,2026-09-23 05:46:20,False,False,False,False,False,False,,Missed Garbage Pickup,B,VALID,MET_SLA
+26-1045283,Traffic Signal Maintenance,C,Closed,2026-08-11 22:30:39,2026-08-12 20:09:11,False,False,False,False,False,False,,Traffic Signal Maintenance,C,VALID,MET_SLA
+26-1045401,MISSED GARBAGE PICKUP  ,K,Open,2026-09-20 21:32:07,,False,False,True,False,False,True,,Missed Garbage Pickup,K,VALID,OPEN_OR_CANCELLED
+26-1046108,Sewer Wastewater,C,Closed,2026-07-24 20:25:09,2026-07-30 16:22:17,False,False,False,False,False,False,,Sewer Wastewater,C,VALID,MISSED_SLA
+26-1045542,Pothole,,Closed,2026-07-01 07:50:17,2026-07-03 21:08:42,True,False,False,False,False,True,,Pothole,UNKNOWN,MISSING_DISTRICT_FLAGGED,MET_SLA
+26-1048671,Water Leak,B,Closed,2026-09-02 07:01:01,2026-09-02 10:44:19,False,False,False,False,False,False,,Water Leak,B,VALID,MET_SLA
+26-1047116,Tree Removal / Trimming,K,Closed,2026-08-04 20:56:09,2026-08-13 01:04:49,False,False,False,False,False,False,,Tree Removal / Trimming,K,VALID,MET_SLA
+26-1047172,Traffic Signal Maintenance,District H,Closed,2026-08-21 15:56:26,2026-08-27 19:48:43,False,True,False,False,False,True,,Traffic Signal Maintenance,H,VALID,MISSED_SLA
+26-1046897,Water Leak,G,Open,2026-07-09 06:41:46,,False,False,False,False,False,False,,Water Leak,G,VALID,OPEN_OR_CANCELLED
+26-1047371,Missed Heavy Trash Pickup,District B,Closed,2026-07-03 04:05:22,2026-07-16 07:18:29,False,True,False,False,False,True,,Missed Heavy Trash Pickup,B,VALID,MISSED_SLA
+26-1048057,Storm Debris / Drainage,C,Cancelled,2026-09-11 14:47:32,,False,False,False,False,False,False,,Storm Debris / Drainage,C,VALID,OPEN_OR_CANCELLED
